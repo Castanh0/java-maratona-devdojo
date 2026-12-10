@@ -15,6 +15,11 @@ public class LocalTimeTest01 {
         System.out.println(time.getHour());
         System.out.println(time.getMinute());
         System.out.println(time.getSecond());
+
+        // diferença entre chronoField e chronoUnit:
+        // chronoField: campo especifico de uma data ou hora
+        // chronoUnit: unidade de medida de tempo, utilizada para somar, subtrair ou calcularIntervalos
+
         System.out.println(time.get(ChronoField.HOUR_OF_DAY));
         // pega a meia noite
         System.out.println(LocalTime.MIDNIGHT);

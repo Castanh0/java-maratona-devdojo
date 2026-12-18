@@ -47,6 +47,5 @@ public class LocaleTest01 {
         // equals():	Comparação entre localidades
         // toString():	Representação textual do Locale
 
-
     }
 }

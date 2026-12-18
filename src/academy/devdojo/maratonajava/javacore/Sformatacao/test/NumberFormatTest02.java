@@ -18,7 +18,7 @@ public class NumberFormatTest02 {
         nfa[2] = NumberFormat.getCurrencyInstance(localeJP);
         nfa[3] = NumberFormat.getCurrencyInstance(localeIT);
 
-        double valor = 10_000.2130;
+        double valor = 10000.2130;
         for(NumberFormat numberFormat : nfa){
             // colocando a quantidade de 00 apos a virgula
             System.out.println(numberFormat.getMaximumFractionDigits());
@@ -26,7 +26,7 @@ public class NumberFormatTest02 {
             System.out.println(numberFormat.format(valor));
         }
 
-        String valorString = "1_000.2130";
+        String valorString = "$1000.2130";
         try {
             // parse troca o string para valor primitivo
             System.out.println(nfa[0].parse(valorString));
